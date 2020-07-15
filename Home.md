@@ -18,7 +18,8 @@ In Blender's Edit menu, select "Preferences..." and then choose the Add-ons tab.
 2. In the Video Sequencer window and the Add menu, select "Images as Animatic".
 3. Choose a directory of images. (No need to select any files.) 
 4. Press the button, "Images as Animatic".  
-  
+
+![Animatic Video Sequencer menu location](https://github.com/edwardswhite/AnimaticVideoSequencer/blob/master/AnimaticVSEimport.png)  
 ## Options
 After the add-on is started from the Add menu, a Blender File View window will open. On the right side of the window there should be a panel of options. If they are not visible, press the gear icon in the upper right part of the window. Detailed descriptions for each setting are below.
   
