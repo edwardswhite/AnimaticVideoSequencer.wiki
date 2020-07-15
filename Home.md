@@ -22,6 +22,8 @@ In Blender's Edit menu, select "Preferences..." and then choose the Add-ons tab.
 ## Options
 After the add-on is started from the Add menu, a Blender File View window will open. On the right side of the window there should be a panel of options. If they are not visible, press the gear icon in the upper right part of the window. Detailed descriptions for each setting are below.
   
+![Animatic Video Sequencer file view](https://github.com/edwardswhite/AnimaticVideoSequencer/blob/master/AnimaticVSEimport.png)
+
 ## Relative Path
 Relative Path is a normal Blender option that tells Blender how to look for files. It is recommended to leave it on. Blender can look for files relative to where the blend file is saved. This makes it easier to transport the blend file to another computer.
 ## Channel
