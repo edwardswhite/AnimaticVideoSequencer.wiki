@@ -49,3 +49,5 @@ __NOTE__ The settings in the file will only be used if the options are selected 
 
 ## Preferences
 The import options can be preset in the add-on preferences. In Blender's Edit menu, select "Preferences..." and then type the word "animatic" (without quotes) in the search box. The Documentation button will link to this GitHub page. The "Report a Bug" button will link to the GitHub issues page for this add-on.
+
+![Animatic Video Sequencer add-on preferences](https://github.com/edwardswhite/AnimaticVideoSequencer/blob/master/AnimaticVSEpreferences.png)
