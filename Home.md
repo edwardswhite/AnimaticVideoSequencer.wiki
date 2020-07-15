@@ -19,14 +19,9 @@ In Blender's Edit menu, select "Preferences..." and then choose the Add-ons tab.
 3. Choose a directory of images. (No need to select any files.) 
 4. Press the button, "Images as Animatic".  
   
-
-![Animatic Video Sequencer menu location](AnimaticVSEmenu.png)
-
 ## Options
 After the add-on is started from the Add menu, a Blender File View window will open. On the right side of the window there should be a panel of options. If they are not visible, press the gear icon in the upper right part of the window. Detailed descriptions for each setting are below.
-
-![Animatic Video Sequencer file view](AnimaticVSEimport.png)
-
+  
 ## Relative Path
 Relative Path is a normal Blender option that tells Blender how to look for files. It is recommended to leave it on. Blender can look for files relative to where the blend file is saved. This makes it easier to transport the blend file to another computer.
 ## Channel
@@ -54,5 +49,3 @@ __NOTE__ The settings in the file will only be used if the options are selected 
 
 ## Preferences
 The import options can be preset in the add-on preferences. In Blender's Edit menu, select "Preferences..." and then type the word "animatic" (without quotes) in the search box. The Documentation button will link to this GitHub page. The "Report a Bug" button will link to the GitHub issues page for this add-on.
-
-![Animatic Video Sequencer preferences](AnimaticVSEpreferences.png)
